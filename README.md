@@ -15,6 +15,7 @@
 - [第 1 期：Skydive 发布两天，开源平替冲到 1.7 万星](issues/001.md)（2026-12-16）
 - [第 2 期：Freefall 两天又涨 1.2 万星，Google 把音乐模型做成能改单段的](issues/002.md)（2026-12-18）
 - [第 3 期：Claude 5.6 同价换代，PromptLayer 被偷走钥匙后永久关停](issues/003.md)（2026-12-25）
+- [第 4 期：Grok 5 跨年夜开测，Gemini Flash 元旦翻倍，GPT-4o 只剩两周](issues/004.md)（2027-01-01）
 
 ## 关于作者
 
